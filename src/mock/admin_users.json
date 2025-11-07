@@ -1,0 +1,34 @@
+﻿{
+  "users": [
+    {
+      "id": 1,
+      "name": "超级管理员",
+      "username": "admin",
+      "password": "123456",
+      "roleKey": "admin",
+      "roleName": "超级管理员",
+      "status": "enabled",
+      "avatar": "https://dummyimage.com/80x80/409eff/fff&text=AD"
+    },
+    {
+      "id": 2,
+      "name": "运营经理",
+      "username": "operator",
+      "password": "123456",
+      "roleKey": "operator",
+      "roleName": "运营经理",
+      "status": "enabled",
+      "avatar": "https://dummyimage.com/80x80/f56c6c/fff&text=OP"
+    },
+    {
+      "id": 3,
+      "name": "客服专员",
+      "username": "service",
+      "password": "123456",
+      "roleKey": "service",
+      "roleName": "客服专员",
+      "status": "disabled",
+      "avatar": "https://dummyimage.com/80x80/67c23a/fff&text=CS"
+    }
+  ]
+}

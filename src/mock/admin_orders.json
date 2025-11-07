@@ -1,0 +1,66 @@
+﻿{
+  "orders": [
+    {
+      "id": 1001,
+      "orderNo": "SO20231101001",
+      "customer": "张三",
+      "status": "paid",
+      "amount": 8999,
+      "payment": "支付宝",
+      "createdAt": "2023-11-01 10:12",
+      "items": [
+        { "name": "旗舰手机", "price": 5999, "quantity": 1 },
+        { "name": "无线耳机", "price": 3000, "quantity": 1 }
+      ]
+    },
+    {
+      "id": 1002,
+      "orderNo": "SO20231102002",
+      "customer": "李四",
+      "status": "pending",
+      "amount": 1299,
+      "payment": "微信支付",
+      "createdAt": "2023-11-02 14:20",
+      "items": [
+        { "name": "智能手表", "price": 1299, "quantity": 1 }
+      ]
+    },
+    {
+      "id": 1003,
+      "orderNo": "SO20231103008",
+      "customer": "王五",
+      "status": "shipped",
+      "amount": 3599,
+      "payment": "银行卡",
+      "createdAt": "2023-11-03 09:15",
+      "items": [
+        { "name": "蓝牙音箱", "price": 599, "quantity": 2 },
+        { "name": "智能电视", "price": 2401, "quantity": 1 }
+      ]
+    },
+    {
+      "id": 1004,
+      "orderNo": "SO20231104003",
+      "customer": "赵六",
+      "status": "paid",
+      "amount": 699,
+      "payment": "支付宝",
+      "createdAt": "2023-11-04 17:40",
+      "items": [
+        { "name": "游戏键盘", "price": 699, "quantity": 1 }
+      ]
+    },
+    {
+      "id": 1005,
+      "orderNo": "SO20231105010",
+      "customer": "孙七",
+      "status": "paid",
+      "amount": 2199,
+      "payment": "微信支付",
+      "createdAt": "2023-11-05 11:05",
+      "items": [
+        { "name": "平板电脑", "price": 2199, "quantity": 1 }
+      ]
+    }
+  ]
+}

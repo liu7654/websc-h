@@ -1,0 +1,54 @@
+﻿{
+  "roles": [
+    {
+      "id": 1,
+      "name": "超级管理员",
+      "key": "admin",
+      "permissions": [
+        "dashboard:view",
+        "user:list",
+        "user:edit",
+        "user:create",
+        "user:disable",
+        "user:delete",
+        "product:list",
+        "product:edit",
+        "product:create",
+        "product:status",
+        "order:list",
+        "order:detail",
+        "order:ship",
+        "role:list",
+        "role:edit",
+        "role:create",
+        "log:list",
+        "setting:manage"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "运营经理",
+      "key": "operator",
+      "permissions": [
+        "dashboard:view",
+        "user:list",
+        "user:edit",
+        "product:list",
+        "product:edit",
+        "order:list",
+        "order:detail",
+        "log:list"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "客服专员",
+      "key": "service",
+      "permissions": [
+        "dashboard:view",
+        "order:list",
+        "order:detail"
+      ]
+    }
+  ]
+}

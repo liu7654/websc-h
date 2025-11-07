@@ -1,0 +1,8 @@
+﻿{
+  "products": [
+    { "id": 2001, "name": "旗舰手机", "price": 5999, "stock": 120, "status": "on", "desc": "年度旗舰款" },
+    { "id": 2002, "name": "智能手表", "price": 1299, "stock": 300, "status": "on", "desc": "运动健康助手" },
+    { "id": 2003, "name": "游戏键盘", "price": 699, "stock": 80, "status": "off", "desc": "机械轴 RGB" },
+    { "id": 2004, "name": "平板电脑", "price": 2199, "stock": 150, "status": "on", "desc": "娱乐办公二合一" }
+  ]
+}
